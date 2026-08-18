@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sgplot_macro_eda",
+  "source_file": "SAS code.sas",
+  "source_blob_sha": "2fa74fd101c3954950c776b2900a787a2e3d6e6b",
+  "source_commit": "4f8a51bfd9651fc87d7b88d8c8db1ae536ff9501",
+  "notes": "EXPLORATORY DATA ANALYSIS section: the %Frequency macro (defined by the author, called once here for gndr as a representative categorical predictor -- the same call pattern used for gndr and mnactic in the original) driving a PROC FREQ + ODS CrossTabFreqs output + PROC SGPLOT clustered bar chart. Same LIBNAME->mock-datalines substitution as earlier bundles; the hardcoded Windows ODS gpath (C:\\Users\\Jose Caloca\\Desktop\\...\\images) is replaced with a relative ./graphs path. The macro body and PROC SGPLOT call are unmodified -- this is a real caller exercising the author's own macro definition."
+}

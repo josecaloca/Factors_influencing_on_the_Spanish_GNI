@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_target_derivation_freq",
+  "source_file": "SAS code.sas",
+  "source_blob_sha": "2fa74fd101c3954950c776b2900a787a2e3d6e6b",
+  "source_commit": "4f8a51bfd9651fc87d7b88d8c8db1ae536ff9501",
+  "notes": "TARGET VARIABLE PREPARATION section: the y recode (hincsrca collapsed into Labour/Capital/Grants/Other Income per the GDP income-approach grouping in the author's comments) and the mnactic collapse into 4 activity groups, plus the PROC FREQ check on y. Same LIBNAME->mock-datalines substitution as t001/t002 to reconstruct ess_01 standalone; the recode logic and PROC FREQ are unmodified."
+}

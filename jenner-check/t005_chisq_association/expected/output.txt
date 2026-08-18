@@ -1,0 +1,37 @@
+                                                   The FREQ Procedure
+
+Table of gndr by mnactic
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+gndr   |  Employed |Unemployed |  Inactive |      Total
+-------+-----------+-----------+-----------+-----------
+Male   |         7 |         6 |         0 |         13
+       |     28.00 |     24.00 |      0.00 |      52.00
+       |     53.85 |     46.15 |      0.00 |     100.00
+       |     46.67 |     66.67 |      0.00 |      52.00
+-------+-----------+-----------+-----------+-----------
+Female |         8 |         3 |         1 |         12
+       |     32.00 |     12.00 |      4.00 |      48.00
+       |     66.67 |     25.00 |      8.33 |     100.00
+       |     53.33 |     33.33 |    100.00 |      48.00
+-------+-----------+-----------+-----------+-----------
+Total  |        15 |         9 |         1 |         25
+
+Statistics for Table of gndr by mnactic
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.0299       0.3624
+Likelihood Ratio Chi-Square               2 2.4324       0.2964
+Mantel-Haenszel Chi-Square                1 0.0370       0.8476
+
+Phi Coefficient                      0.2850
+Contingency Coefficient              0.2740
+Cramer's V                           0.2850
+
+WARNING: 67% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+

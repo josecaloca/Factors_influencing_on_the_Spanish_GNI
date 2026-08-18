@@ -1,0 +1,12 @@
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss
+ --------------------------
+ hincsrca       25        0
+ gndr           25        0
+ mnactic        25        0
+ hhmmb          25        0
+ eduyrs         25        0
+ agea           25        0
+ --------------------------
+

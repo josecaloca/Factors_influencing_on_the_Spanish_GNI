@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_load_clean_freq",
+  "source_file": "SAS code.sas",
+  "source_blob_sha": "2fa74fd101c3954950c776b2900a787a2e3d6e6b",
+  "source_commit": "4f8a51bfd9651fc87d7b88d8c8db1ae536ff9501",
+  "notes": "LOAD DATASET + DROPPING sections (lines 1-92). Original reads b.ess9e03_1 via a LIBNAME on the author's local Windows folder (ESS round 9 raw extract) and filters cntry='ES' with a WHERE against that SET source; substituted with 30 rows of mock ESS-shaped data (cntry, hincsrca, gndr, mnactic, hhmmb, eduyrs, agea) read via DATALINES, using subsetting IF in place of WHERE since WHERE requires a SET/MERGE/MODIFY source. PROC FORMAT block, cleaning DATA step (drops refusal/don't-know/no-answer/999 codes) and the two PROC FREQ distribution checks run unmodified."
+}
