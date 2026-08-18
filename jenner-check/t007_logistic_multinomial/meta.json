@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_logistic_multinomial",
+  "source_file": "SAS code.sas",
+  "source_blob_sha": "2fa74fd101c3954950c776b2900a787a2e3d6e6b",
+  "source_commit": "4f8a51bfd9651fc87d7b88d8c8db1ae536ff9501",
+  "notes": "MODELLING section: the capstone multinomial logistic regression (PROC LOGISTIC, link=glogit) regressing source-of-income (y, 4 levels) on age/gender/main-activity/household-size/education, with CLASS reference coding, profile-likelihood odds-ratio CIs, lack-of-fit test, R-square, classification table, predicted probabilities, and ODS-captured classification output. Same LIBNAME->mock-datalines substitution as earlier bundles (25 mock rows) to reconstruct ess_02 standalone; PROC LOGISTIC statement/options unmodified. Note: with only 25 mock rows against a 4-level generalized-logit model with 2 class predictors, SAS's own convergence check (correctly) reports non-convergence -- this is the documented small-sample behavior of PROC LOGISTIC, not a Jenner defect; the procedure still completes and returns full parameter/odds-ratio tables, which is what this bundle pins."
+}

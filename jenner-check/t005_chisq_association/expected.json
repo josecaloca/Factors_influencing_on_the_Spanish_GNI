@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T04:00:00Z",
+  "_captured_run_id": "r_a02c72b3e9134dcba9929204da5835ce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ess_02 (25 rows, 6 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

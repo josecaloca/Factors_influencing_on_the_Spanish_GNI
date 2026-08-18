@@ -1,0 +1,74 @@
+           The LOGISTIC Procedure           
+             Model Information              
+
+Data Set                   WORK.ESS_02      
+Response Variable          y                
+Number of Response Levels  4                
+Model                      generalized logit
+Optimization Technique     Newton-Raphson   
+
+Number of Observations Read        25
+Number of Observations Used        25
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          89.013
+-2 Log L     47.013
+SC          114.609
+
+                       Analysis of Maximum Likelihood Estimates                       
+
+Parameter                    DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  ----------  --------  --------  --------------  ---------------  ----------
+Intercept                     1   -1.2420          8.5512           0.0211      0.8845
+gndr       Female             1    1.5809          2.0392           0.6010      0.4382
+mnactic    Inactive           1    2.4858          4.5708           0.2958      0.5865
+mnactic    Unemployed         1   -0.9008          5.3439           0.0284      0.8661
+agea                          1    0.0107          0.1557           0.0047      0.9452
+hhmmb                         1   -0.0436          0.6490           0.0045      0.9464
+eduyrs                        1   -0.0665          0.3852           0.0298      0.8629
+Intercept                     1    0.5824         12.2784           0.0022      0.9622
+gndr       Female             1   -3.1254          3.8455           0.6605      0.4164
+mnactic    Inactive           1   -0.4607         16.1699           0.0008      0.9773
+mnactic    Unemployed         1    0.9199          6.7131           0.0188      0.8910
+agea                          1    0.0517          0.2482           0.0434      0.8351
+hhmmb                         1   -0.6850          0.6669           1.0547      0.3044
+eduyrs                        1   -0.1384          0.5183           0.0713      0.7894
+Intercept                     1    0.0794         10.6642           0.0001      0.9941
+gndr       Female             1    0.1322          2.7413           0.0023      0.9615
+mnactic    Inactive           1   -0.4517         13.5883           0.0011      0.9735
+mnactic    Unemployed         1    1.7997          7.0345           0.0655      0.7981
+agea                          1   -0.0394          0.2252           0.0306      0.8611
+hhmmb                         1   -0.2282          0.7947           0.0825      0.7740
+eduyrs                        1   -0.0120          0.4888           0.0006      0.9804
+
+Profile Likelihood Confidence Limits for Odds Ratios
+
+                          95% Confidence Limits
+Effect    Point Estimate                       
+--------  --------------  ----------  ---------
+gndr               4.859       0.089    264.420
+mnactic           12.011       0.002   >999.999
+mnactic            0.406      <0.001   >999.999
+agea               1.011       0.745      1.371
+hhmmb              0.957       0.268      3.416
+eduyrs             0.936       0.440      1.991
+gndr               0.044      <0.001     82.408
+mnactic            0.631      <0.001   >999.999
+mnactic            2.509      <0.001   >999.999
+agea               1.053       0.647      1.713
+hhmmb              0.504       0.136      1.863
+eduyrs             0.871       0.315      2.405
+gndr               1.141       0.005    245.943
+mnactic            0.637      <0.001   >999.999
+mnactic            6.048      <0.001   >999.999
+agea               0.961       0.618      1.495
+hhmmb              0.796       0.168      3.779
+eduyrs             0.988       0.379      2.575
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_means_missing",
+  "source_file": "SAS code.sas",
+  "source_blob_sha": "2fa74fd101c3954950c776b2900a787a2e3d6e6b",
+  "source_commit": "4f8a51bfd9651fc87d7b88d8c8db1ae536ff9501",
+  "notes": "The PROC MEANS n nmiss missing-value check from the DROPPING section. Same LIBNAME->mock-datalines substitution as t001 (see its meta.json) to reconstruct ess_01 standalone; the PROC MEANS call itself is unmodified."
+}

@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT sex defined (4 ranges).
+NOTE: FORMAT sourceinc defined (14 ranges).
+NOTE: FORMAT mainactivity defined (4 ranges).
+NOTE: FORMAT peoplelivinghouse defined (6 ranges).
+NOTE: FORMAT yearsedu defined (6 ranges).
+NOTE: FORMAT age defined (2 ranges).
+NOTE: FORMAT national_income defined (4 ranges).
+NOTE: DATA ess
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote ess (30 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ess_01
+
+
+NOTE: Read 30 rows from ess.
+NOTE: Wrote ess_01 (25 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ess_02
+
+
+NOTE: Read 25 rows from ess_01.
+NOTE: Wrote ess_02 (25 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: CROSSTABFREQS -> pct01
+NOTE: PROC FREQ statement used.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=PNG).
+NOTE: PROC SGPLOT data=pct01
+
+NOTE: PROC SGPLOT output written to: ./ods_output/gndr_barplot.png

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_chisq_association",
+  "source_file": "SAS code.sas",
+  "source_blob_sha": "2fa74fd101c3954950c776b2900a787a2e3d6e6b",
+  "source_commit": "4f8a51bfd9651fc87d7b88d8c8db1ae536ff9501",
+  "notes": "COLLINEARITY section: chi-square test of association between gender and the collapsed main-activity group (PROC FREQ tables gndr*mnactic / chisq). Same LIBNAME->mock-datalines substitution as earlier bundles to reconstruct ess_02 standalone; the PROC FREQ/chisq call is unmodified."
+}

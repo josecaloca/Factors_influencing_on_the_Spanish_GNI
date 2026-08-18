@@ -1,0 +1,9 @@
+                                                   The FREQ Procedure
+
+                                            Cumulative    Cumulative
+y                 Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Labour Income            13     52.00           13        52.00
+Capital Income            5     20.00           18        72.00
+Grants                    5     20.00           23        92.00
+Other Income              2      8.00           25       100.00

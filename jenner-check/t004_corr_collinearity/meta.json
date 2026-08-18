@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_collinearity",
+  "source_file": "SAS code.sas",
+  "source_blob_sha": "2fa74fd101c3954950c776b2900a787a2e3d6e6b",
+  "source_commit": "4f8a51bfd9651fc87d7b88d8c8db1ae536ff9501",
+  "notes": "COLLINEARITY section: PROC CORR checking pairwise correlation among the three continuous predictors (agea, hhmmb, eduyrs) before modeling. Same LIBNAME->mock-datalines substitution as t001-t003 to reconstruct ess_02 standalone; the PROC CORR call is unmodified."
+}
